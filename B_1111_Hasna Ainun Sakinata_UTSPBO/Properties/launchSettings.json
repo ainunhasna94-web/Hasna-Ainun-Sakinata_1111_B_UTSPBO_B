@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "B_1111_Hasna Ainun Sakinata_UTSPBO": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
